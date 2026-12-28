@@ -4,7 +4,7 @@ A plain static website: no build step, no server, no accounts, no tracking, no o
 
 **See it on your computer:** unzip the folder and open `index.html`.
 
-**Put it online:** upload everything in this folder to any static host (Render static site, Vercel, Netlify), with no build command and this folder as the publish directory.
+**Put it online:** in the GitHub repository, open Settings, then Pages, choose "Deploy from a branch", pick `main` and `/ (root)`, and save. Any other static host works too, with no build command.
 
 - `index.html`: front page
 - `the-sun-has-no-tribe.html`, `the-christ-nobody-wants-to-be.html`: a page for each book, with every chapter
