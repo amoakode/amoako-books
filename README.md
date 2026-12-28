@@ -10,7 +10,7 @@ A plain static website: no build step, no server, no accounts, no tracking, no o
 - `the-sun-has-no-tribe.html`, `the-christ-nobody-wants-to-be.html`: a page for each book, with every chapter
 - `read/`: one page per chapter
 - `search.html`, `search-text.js`: search across both books
-- `books/`: the original PDFs, unchanged
+- `books/`: the PDFs of the two novels, matching the text on the site
 - `art/`: the pen drawings from the PDF of The Christ Nobody Wants to Be, and the desert pictures made for this site
 - `fonts/`: Marcellus and Literata, both under the SIL Open Font License
 - `library.html`, `library/`, `covers/`: the sixty-four books copied from LandCheck Books on 28 December 2026, one page each; their chapters are in `read/`
