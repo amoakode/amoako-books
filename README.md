@@ -13,3 +13,6 @@ A plain static website: no build step, no server, no accounts, no tracking, no o
 - `books/`: the original PDFs, unchanged
 - `art/`: the pen drawings from the PDF of The Christ Nobody Wants to Be, and the desert pictures made for this site
 - `fonts/`: Marcellus and Literata, both under the SIL Open Font License
+- `library.html`, `library/`, `covers/`: the sixty-four books copied from LandCheck Books on 28 December 2026, one page each; their chapters are in `read/`
+- `service-worker.js`: clears the old Seneroy AI farm app from browsers that visited when it lived at this address. Keep it.
+- `app.html`, `market.html` and other farm page names: forward old links to www.aisfarm.com
