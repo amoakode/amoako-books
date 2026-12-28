@@ -11,5 +11,5 @@ A plain static website: no build step, no server, no accounts, no tracking, no o
 - `read/`: one page per chapter
 - `search.html`, `search-text.js`: search across both books
 - `books/`: the original PDFs, unchanged
-- `art/`: the pen drawings, taken from the PDF of The Christ Nobody Wants to Be
-- `fonts/`: Young Serif and Literata, both under the SIL Open Font License
+- `art/`: the pen drawings from the PDF of The Christ Nobody Wants to Be, and the desert pictures made for this site
+- `fonts/`: Marcellus and Literata, both under the SIL Open Font License
