@@ -36,6 +36,7 @@
 
   var box=$('#q');
   if(box){
+    var given=new URLSearchParams(location.search).get('q');if(given)box.value=given;
     var data=window.SENEROY_TEXT||[],out=$('#hits'),n=$('#n'),t;
     function el(tag,txt){var e=document.createElement(tag);if(txt!=null)e.textContent=txt;return e}
     function run(){
