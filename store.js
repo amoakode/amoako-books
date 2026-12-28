@@ -11,9 +11,12 @@
   var ok=s.last&&/^read\/([\w-]+)\/[\w.-]+\.html$/.exec(s.last.href),box=$('#resume'),go=$('#read');
   if(ok&&box){
     var a=document.createElement('a'),i=new Image(),t=document.createElement('div'),h=document.createElement('strong'),p=document.createElement('span');
-    a.href=s.last.href;i.src='covers/'+ok[1]+'.webp';i.alt='';h.textContent='Continue reading';p.textContent=s.last.label;t.append(h,p);a.append(i,t);box.append(a);box.hidden=false;
+    a.href=s.last.href;i.src='covers/'+ok[1]+'.webp?v=5';i.alt='';h.textContent='Continue reading';p.textContent=s.last.label;t.append(h,p);a.append(i,t);box.append(a);box.hidden=false;
   }
-  if(ok&&go&&ok[1]===go.dataset.book){go.href=go.getAttribute('href').replace(/read\/.*/,'')+s.last.href;go.textContent='Continue reading'}
+  var mine=go&&((s.books||{})[go.dataset.book]||(ok&&ok[1]===go.dataset.book&&s.last));
+  if(mine&&/^read\/[\w-]+\/[\w.-]+\.html$/.test(mine.href)&&!/front\.html$/.test(mine.href)){go.href=go.getAttribute('href').replace(/read\/.*/,'')+mine.href;go.textContent='Continue reading'}
+  function unfold(){var d=/^#(novel|book)-/.test(location.hash)&&document.querySelector(location.hash);if(!d)return;var o=d.closest('details');if(o){o.open=true;d.scrollIntoView()}}
+  addEventListener('hashchange',unfold);unfold();
   var sh=$('#share');
   if(sh)sh.onclick=function(){
     var d={title:document.title,url:location.href.split('#')[0]};
