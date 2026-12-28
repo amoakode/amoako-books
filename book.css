@@ -104,3 +104,4 @@ dialog{border:0;padding:0;color:var(--ink);background:var(--sheet);font:400 16.5
 @media(max-width:560px){.rh{display:none}}
 @media(max-height:560px){.head{padding:calc(var(--lh)*.5) 0 calc(var(--lh)*.6)}}
 @media print{.bar,.onward,.under,.turn{display:none!important}}
+.sofar{padding-bottom:var(--lh)}.read .sofar h2{text-align:center;font-weight:400;font-size:1.5em;margin:calc(var(--lh)*1.5) 0 var(--lh)}.read .sofar p{text-indent:0;margin:0 0 calc(var(--lh)*.5)}html.paged .sofar{break-after:column}
