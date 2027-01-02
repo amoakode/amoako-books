@@ -105,3 +105,9 @@ dialog{border:0;padding:0;color:var(--ink);background:var(--sheet);font:400 16.5
 @media(max-height:560px){.head{padding:calc(var(--lh)*.5) 0 calc(var(--lh)*.6)}}
 @media print{.bar,.onward,.under,.turn{display:none!important}}
 .sofar{padding-bottom:var(--lh)}.read .sofar h2{text-align:center;font-weight:400;font-size:1.5em;margin:calc(var(--lh)*1.5) 0 var(--lh)}.read .sofar p{text-indent:0;margin:0 0 calc(var(--lh)*.5)}html.paged .sofar{break-after:column}
+/* the farming books: pencil drawings, sources and accounts */
+.read figure{text-align:center;break-inside:avoid;margin:0 0 var(--lh)}.read figure img.pencil{display:block;max-width:100%;width:auto;height:auto;max-height:60vh;margin:0 auto}html.paged .read figure img.pencil{max-height:calc(var(--ph)*.46)}
+.read figure+.head{padding-top:0}.read p+figure{margin-top:var(--lh)}
+html[data-paper=night] .read img.pencil{filter:brightness(.82)}html[data-paper=sand] .read img.pencil{mix-blend-mode:multiply}
+.read .stars{text-align:center;text-indent:0;letter-spacing:.3em;color:var(--soft);margin:calc(var(--lh)/2) 0}.read .stars+p{text-indent:0}.srcs{text-align:left}.srcs p,.srcs li{text-align:left}.srcs ul{list-style:none;padding:0}.srcs li{margin-bottom:calc(var(--lh)/2)}
+.read .tbl{margin:var(--lh) 0;break-inside:avoid;overflow-x:auto}.read table{border-collapse:collapse;margin:0 auto;min-width:70%}.read td,.read th{text-align:left;vertical-align:top;padding:.25em 1em .25em 0;border-bottom:1px solid var(--line);font-weight:400}.read th{font-style:italic}

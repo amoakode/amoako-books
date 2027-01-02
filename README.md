@@ -16,3 +16,4 @@ A plain static website: no build step, no server, no accounts, no tracking, no o
 - `library.html`, `library/`, `covers/`: the sixty-four books copied from LandCheck Books on 28 December 2026, one page each; their chapters are in `read/`
 - `service-worker.js`: clears the old Seneroy AI farm app from browsers that visited when it lived at this address. Keep it.
 - `app.html`, `market.html` and other farm page names: forward old links to www.aisfarm.com
+- `art/farm/`, and the twenty farming books (The Earth Owes Us Nothing, The Poison on the Educated Man’s Plate): added 2 January 2027. The same books are at www.aisfarm.com/books/, which their canonical links point to.
